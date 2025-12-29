@@ -59,4 +59,4 @@
 
 ## 📫 Contact Me
 
-![Discord](https://img.shields.io/badge/-@harmfulseal-blue?logo=Discord&logoColor=white&style=for-the-badge)
+![Discord](https://img.shields.io/badge/-@sealsgomeow-blue?logo=Discord&logoColor=white&style=for-the-badge)
